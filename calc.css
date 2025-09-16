@@ -1,0 +1,76 @@
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ background-image: url('https://static.vecteezy.com/system/resources/previews/014/848/053/non_2x/aesthetic-black-comic-background-design-suitable-for-comics-poster-designs-invitations-greeting-cards-and-more-vector.jpg');
+  font-family: Arial, sans-serif;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.calc {
+  width: 300px;
+ background-color: #808080;
+  padding: 20px;
+  border-radius: 50px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+
+#display {
+  height: 60px;
+  font-size: 1.5rem;
+  text-align: right;
+  padding: 10px;
+  border: none;
+  outline: none;
+  background-color: #e0e0e0;
+  border-radius: 50px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+button {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  background: #e0e0e0;
+  
+}
+
+button:hover {
+  background: #d0d0d0;
+}
+
+
+
+
+
+.eq {
+  background: #4caf50;
+  color: white;
+  font-weight: bold;
+}
+
+
+.clear {
+  grid-column: span 4;
+  border-radius: 20px;
+  background: #f44336;
+  color: white;
+  font-weight: bold;
+}
